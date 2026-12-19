@@ -17,6 +17,17 @@
     chips.forEach((c) => c.addEventListener("click", () => apply(c === all ? "" : c.dataset.doing)));
   }
 
+  // ---------- a link to a folded section opens it ----------
+  const openTo = () => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const t = id && document.getElementById(id);
+    if (!t) return;
+    const d = t.matches("details") ? t : t.querySelector(":scope > details") || t.closest("details");
+    if (d && !d.open) { d.open = true; t.scrollIntoView(); }
+  };
+  openTo();
+  window.addEventListener("hashchange", openTo);
+
   // ---------- motion: only where v2.js turned on its third pass (.m3), which it never does with reduced motion ----------
   if (!root.classList.contains("m3") || !("IntersectionObserver" in window)) return;
   const loader = document.querySelector(".loader");
