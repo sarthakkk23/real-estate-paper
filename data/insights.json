@@ -1,0 +1,453 @@
+{
+ "meta": {
+  "captured_on": "2026-11-17",
+  "snapshot": "2026-11-17"
+ },
+ "tokens": {
+  "findings": "22",
+  "land_rise": "126",
+  "homes_rise": "38",
+  "median_rise": "47"
+ },
+ "insights": {
+  "findings": [
+   {
+    "id": "L1",
+    "order": 1,
+    "tier": "Lead",
+    "chapter": "Land at JDA's auctions",
+    "title": "Plots rose far faster than homes, 2019 to 2025",
+    "slug": "land-against-homes",
+    "path": "insights/land-against-homes/",
+    "value": "126",
+    "unit": "%",
+    "label": "Rise in plot prices at JDA's auctions, 2019 to 2025",
+    "headline": "From 2019 to 2025, plots at JDA's auctions rose about 126%. Over the same years, the value banks put on Jaipur homes rose about 38%. These are two numbers about two different things. Read them side by side.",
+    "use": "you bring an old land value up to today, or a plot owner reads a home-price index as if it were his plot's price.",
+    "limit": "One seller's new plots, not Jaipur's whole land market; only 6 schemes sold in both years. The homes figure includes buildings, moves slowly by design, and rests on one reading.",
+    "figures": [
+     "l1_land_r",
+     "l1_residex_r"
+    ]
+   },
+   {
+    "id": "L2",
+    "order": 2,
+    "tier": "Lead",
+    "chapter": "Which plot",
+    "title": "A big commercial (shop) plot fetches less per sq m; a big house plot barely does",
+    "slug": "which-plot-size",
+    "path": "insights/which-plot-size/",
+    "value": "24",
+    "unit": "%",
+    "label": "Less per sq m for a commercial (shop) plot of 300-500 sq m (359-598 sq yd) than one of 100-150 sq m (120-179 sq yd), same JDA scheme and year",
+    "headline": "At JDA's auctions, a big commercial plot fetches about 24% less per sq m than a mid-sized one in the same scheme and year. A small commercial plot fetches about 14% more. For house plots, size barely changes the rate per sq m.",
+    "use": "you price a large commercial plot, or decide what mix of plot sizes a scheme should sell.",
+    "limit": "At JDA's auctions only. The gap between commercial and house plots could partly be chance: it did not pass my strictest test. JDA sets its starting price per sq m, which may pull bids towards one rate. The very largest house plots rest on few sales.",
+    "figures": [
+     "st_bc_25_r",
+     "st_bc_300_r"
+    ]
+   },
+   {
+    "id": "L3",
+    "order": 3,
+    "tier": "Lead",
+    "chapter": "How sure is a comparable",
+    "title": "A comparable from the same scheme and year is good to about 14% either way",
+    "slug": "how-wide-a-comparable",
+    "path": "insights/how-wide-a-comparable/",
+    "value": "±14",
+    "unit": "%",
+    "label": "How close a comparable from the same JDA scheme, use and year gets you: 8 in 10 plots sold within about this much of the scheme's usual rate",
+    "headline": "Inside one JDA scheme, one use and one year, 8 in 10 plots sold within about 14% of the scheme's usual rate, either way. Carry that rate to another year and the error widens: when I hid 2026 from my sums and made them guess it, the price actually paid ran from about 28% below my guess to about 39% above it (8 plots in 10).",
+    "use": "you value a plot from a comparable sale, or a client is quoted a rate that looks far from the scheme's usual.",
+    "limit": "At JDA's auctions, not the open market. One test year only, and a year of fast rises. The band looked wider in 2020-24, but that could be chance, so I claim no trend.",
+    "figures": [
+     "c_in10_80",
+     "c_ten",
+     "st_disp_pm80_r",
+     "st_oos_p10_r",
+     "st_oos_p90_r"
+    ]
+   },
+   {
+    "id": "L4",
+    "order": 4,
+    "tier": "Lead",
+    "chapter": "What gets registered",
+    "title": "Plotted schemes now lead Jaipur's new RERA registrations, on a long trend",
+    "slug": "plotted-schemes-lead-rera",
+    "path": "insights/plotted-schemes-lead-rera/",
+    "value": "6",
+    "unit": "in 10",
+    "label": "New RERA projects in Jaipur district that were plotted schemes in 2025, up from about 3 in 10 in 2018",
+    "headline": "In 2018, about 3 in 10 new RERA projects in Jaipur district were plotted schemes. In 2025 it was about 6 in 10. This is a long trend since 2018, not a one-year jump: the trend up to 2024 alone points to about 53% for 2025, close to what happened.",
+    "use": "you write the note on what to build on a Jaipur site: plotted colony or apartments.",
+    "limit": "RERA counts projects or phases, not homes or area. A project's year is the year in its registration number. 67% of the rise in the plotted share came before the state's circular of 30 December 2024, which may still have added to 2025.",
+    "figures": [
+     "c_ten",
+     "l6_pl2018_in10",
+     "l6_pl2025_in10",
+     "st_rera_pred_r"
+    ]
+   },
+   {
+    "id": "L5",
+    "order": 5,
+    "tier": "Lead",
+    "chapter": "Which price, and what a purchase costs",
+    "title": "Jaipur's published prices disagree, so name the one you quote",
+    "slug": "which-price",
+    "path": "insights/which-price/",
+    "value": "−3.4",
+    "unit": "% to +64.6%",
+    "label": "How much Jaipur's published price figures moved, each over its own twelve months, all within July 2022 to December 2024: from builders' quoted prices to new launch prices",
+    "headline": "Each over its own twelve months, all within July 2022 to December 2024, Jaipur's published price figures ran from −3.4% (builders' quoted prices) to +64.6% (new launch prices). In between: bank valuations of homes +7.6%, registered sale prices −0.3%, plots at JDA's auctions +19.9%.",
+    "use": "a feasibility report or a valuation has to say which price it quotes.",
+    "limit": "Each publisher measures over its own twelve months, so the periods do not match exactly. Housing.com's figure is quoted from a news report, not checked at its source. No figure is ranked as the right one.",
+    "figures": [
+     "pm_a_builder",
+     "pm_a_jda",
+     "pm_a_launch",
+     "pm_a_nhb",
+     "pm_a_rbi",
+     "pm_a_span"
+    ]
+   },
+   {
+    "id": "L6",
+    "order": 6,
+    "tier": "Lead",
+    "chapter": "Timing",
+    "title": "Nothing in JDA's data tells you next year's price in a zone",
+    "slug": "nothing-predicts-zone-price",
+    "path": "insights/nothing-predicts-zone-price/",
+    "value": "No signal worked",
+    "unit": "",
+    "label": "Five signals from JDA's auctions, tested on 28 zone-years (one zone in one year): together they guessed next year's price change in a zone worse than the city's average did",
+    "headline": "I tested five signals from JDA's auctions: this year's price change, the number of auctions, the change in that number, how many plots sold at the lowest step, and how many were being re-auctioned. Together, they guessed next year's price change in a zone worse than simply assuming every zone moves with the city's average.",
+    "use": "someone asks \"which corridor next?\", or a pitch names next year's winning zone from past auction prices. You can stop looking for that answer in JDA's auction data.",
+    "limit": "A small set of zones and years. It shows that these signals do not predict; it does not show that nothing could. JDA's lists of plots offered and its starting prices were not available to test.",
+    "figures": []
+   },
+   {
+    "id": "L7",
+    "order": 7,
+    "tier": "Lead",
+    "chapter": "Timing",
+    "title": "There is no launch discount inside a JDA scheme",
+    "slug": "no-launch-discount",
+    "path": "insights/no-launch-discount/",
+    "value": "Less than 1%",
+    "unit": "",
+    "label": "The difference between plots sold in a scheme's first year and in its second year: they sold for about the same, each scheme compared only with itself",
+    "headline": "Inside the same JDA scheme, plots sold in its first year fetched about the same rate as plots sold in its second year: a difference of less than 1%, which is no difference at all. Which scheme you buy in matters; when you buy inside it does not.",
+    "use": "a client asks whether to buy at a scheme's launch or wait. You can stop looking for a launch discount at JDA's auctions: inside a scheme, the timing made no difference.",
+    "limit": "At JDA's auctions only. It assumes a scheme's prices stop changing with its age after three years, and it covers schemes that started from 2007. Other cut-offs were not tried.",
+    "figures": [
+     "st_lc_within_r"
+    ]
+   },
+   {
+    "id": "L8",
+    "order": 8,
+    "tier": "Lead",
+    "chapter": "Land at JDA's auctions",
+    "title": "The simple middle price hides about half the rise",
+    "slug": "a-median-hides-the-rise",
+    "path": "insights/a-median-hides-the-rise/",
+    "value": "47",
+    "unit": "%",
+    "label": "Rise in the simple middle price of JDA's winning bids, 2019 to 2025: half sold above it, half below",
+    "headline": "The simple middle price of JDA's winning bids rose about 47% from 2019 to 2025. Comparing like with like, land rose about 97% zone by zone and about 126% scheme by scheme. The middle price rose less because, since 2019, JDA has sold far more of its plots in its cheaper outer zones.",
+    "use": "someone quotes the typical auction price, the middle one, as what land did.",
+    "limit": "Which of the figures that compare like with like is right is a judgement. This shows that a middle price understates JDA's rise, not that any other published figure is wrong.",
+    "figures": [
+     "l1_land_r",
+     "l1_land_zone_r",
+     "l2_median_r"
+    ]
+   },
+   {
+    "id": "C1",
+    "order": 9,
+    "tier": "Core",
+    "chapter": "Which plot",
+    "title": "A commercial (shop) plot fetches about half as much again as a house plot in the same scheme",
+    "slug": "commercial-premium",
+    "path": "insights/commercial-premium/",
+    "value": "48",
+    "unit": "%",
+    "label": "More per sq m for a commercial plot than a house plot in the same JDA scheme, 2025-26",
+    "headline": "Since 2020, at JDA's auctions, a commercial plot has fetched about half as much again per sq m as a house plot in the same scheme. The gap was +57.6% in 2020-22, +53.9% in 2023-24 and about 48% in 2025-26.",
+    "use": "you price commercial plots against house plots inside one planned scheme, or decide how much of a layout to give to commercial plots.",
+    "limit": "At JDA's auctions only. These are small commercial plots inside planned schemes, not high-street land. The latest figure rests on only 9 schemes and 21 commercial-plot sales. \"Steady\" holds only since 2020.",
+    "figures": [
+     "l4_p2022",
+     "l4_p2324",
+     "l4_p2526_r"
+    ]
+   },
+   {
+    "id": "C2",
+    "order": 10,
+    "tier": "Core",
+    "chapter": "Land at JDA's auctions",
+    "title": "Fewer auctions in a zone did not mean weaker prices there",
+    "slug": "volume-and-price",
+    "path": "insights/volume-and-price/",
+    "value": "5",
+    "unit": "of 6 zones",
+    "label": "In 2025 JDA sold fewer plots than in 2024 in 6 of the 7 zones I could measure, and prices at its auctions still rose in 5 of them",
+    "headline": "At JDA's auctions, a zone's number of auctions and its price moved independently. In 2025 JDA sold fewer plots than in 2024 in 6 of the 7 zones I could measure, and prices still rose in 5 of them. Over every zone and year since 2020, the link between the two was next to nothing.",
+    "use": "someone reads fewer JDA auctions in an area as a sign that land there is getting cheaper.",
+    "limit": "At JDA's auctions only. It counts plots sold, not plots offered. It rests on a small set of zones and years. Nothing here says that fewer plots caused anything.",
+    "figures": [
+     "st_z25_fewer",
+     "st_z25_fewer_rose",
+     "st_z25_zones"
+    ]
+   },
+   {
+    "id": "C3",
+    "order": 11,
+    "tier": "Core",
+    "chapter": "Land at JDA's auctions",
+    "title": "JDA sold less than half as many plots in 2025 as in 2024, while its prices rose",
+    "slug": "jda-sold-fewer-plots",
+    "path": "insights/jda-sold-fewer-plots/",
+    "value": "55",
+    "unit": "%",
+    "label": "Fewer land sales on JDA's results page in 2025 than in 2024: 555 against 1,245",
+    "headline": "JDA's results page lists 555 land sales in 2025 against 1,245 in 2024: about 55% fewer. Over the same year, prices at JDA's auctions rose +23.4%, each scheme compared only with its own earlier sales. Fewer plots came to auction; the ones that did sold for more.",
+    "use": "you need to explain the drop in JDA plot sales in 2025, or someone takes it as a sign of falling demand.",
+    "limit": "It counts sales on JDA's results page, not plots offered. The value is the price agreed at auction, not cash received. These are JDA's sales, not Jaipur's plot market.",
+    "figures": [
+     "l2_lfl_2425",
+     "l5_chg_r",
+     "l5_n2024",
+     "l5_n2025"
+    ]
+   },
+   {
+    "id": "C4",
+    "order": 12,
+    "tier": "Core",
+    "chapter": "What gets registered",
+    "title": "Over all years, about half of Jaipur's RERA projects are apartments, far more than in the rest of the state; since 2025, most new ones are plotted schemes",
+    "slug": "apartment-market",
+    "path": "insights/apartment-market/",
+    "value": "52.0",
+    "unit": "%",
+    "label": "Of the projects Jaipur district has registered with RERA are group housing (apartments)",
+    "headline": "About half of the projects Jaipur district has registered with RERA are apartment projects: 5 in 10. In the rest of Rajasthan it is about 3 in 10. This counts every year together: among new registrations, plotted schemes have led in Jaipur since 2025 (see: Plotted schemes lead).",
+    "use": "someone applies a Rajasthan-wide trend for plotted colonies to Jaipur, or sizes Jaipur's apartment pipeline.",
+    "limit": "RERA counts projects, not homes. One tower and one colony each count as one, so this says nothing about how many flats or plots there are.",
+    "figures": [
+     "c_ten",
+     "l6_reg_gh_jai",
+     "l6_reg_gh_jai_in10",
+     "l6_reg_gh_rest_in10"
+    ]
+   },
+   {
+    "id": "C5",
+    "order": 13,
+    "tier": "Core",
+    "chapter": "Land at JDA's auctions",
+    "title": "Zone 9 had the largest rise of any JDA zone I could measure fairly",
+    "slug": "zone-9",
+    "path": "insights/zone-9/",
+    "value": "185",
+    "unit": "%",
+    "label": "Rise in plot prices at JDA's auctions in zone 9, 2020-22 to 2025-26, each scheme compared only with its own earlier sales",
+    "headline": "In JDA's zone 9, plots at JDA's auctions sold in 2025-26 for about 2.8 times their 2020-22 level, each scheme compared only with its own earlier sales: a rise of about 185%. That is the largest rise of any JDA zone I could measure fairly, with enough schemes selling in both periods to compare like with like.",
+    "use": "a land owner near JDA's zone 9 schemes (Jagatpura, Goner Road, the south-east Ring Road) asks what JDA's own plots there did.",
+    "limit": "At JDA's auctions only, in JDA's own schemes; not a colony's value. Only 4 schemes sold in both periods, and only 73 auctions came in 2025-26. Nothing in JDA's data predicts next year's zone price (see: Nothing predicts next year), so this does not say zone 9 will keep rising.",
+    "figures": [
+     "l3_z9_r",
+     "l3_z9_times_r"
+    ]
+   },
+   {
+    "id": "C6",
+    "order": 14,
+    "tier": "Core",
+    "chapter": "Circle rates",
+    "title": "The July 2026 circle-rate revision moved each office by a very different amount",
+    "slug": "july-2026-revision",
+    "path": "insights/july-2026-revision/",
+    "value": "+47.7",
+    "unit": "%",
+    "label": "Typical rise in residential circle rates in the SANGANER-I office in the July 2026 revision, on the city's edge",
+    "headline": "The July 2026 revision raised circle rates by very different amounts in different offices. In the walled-city office, residential rates rose about 19% and commercial rates barely moved (+1.2%). On the city's edge, residential rates rose +47.7% in SANGANER-I, +47.2% in SANGANER-II and +45.5% in BASSI.",
+    "use": "you redo a stamp-duty cost line written before August 2026, or a buyer asks how much his duty base moved.",
+    "limit": "These are sampled colonies in 7 offices, not weighted by how many sales each sees. 9 of 27 offices could not be dated. A circle rate is the government's minimum value for stamp duty, not a price. No rupee rate is shown on this site.",
+    "figures": [
+     "s1_bassi_res",
+     "s1_s1_res",
+     "s1_s2_res",
+     "s1_vi_com",
+     "s1_vi_res_r"
+    ]
+   },
+   {
+    "id": "C7",
+    "order": 15,
+    "tier": "Core",
+    "chapter": "What gets registered",
+    "title": "\"Completed\" on RERA records a filing, not a handover",
+    "slug": "completed-is-a-label",
+    "path": "insights/completed-is-a-label/",
+    "value": "57",
+    "unit": "%",
+    "label": "Of Jaipur projects registered with RERA in 2024 were already marked \"Completed\" by November 2026, 23 to 34 months after registering",
+    "headline": "About 6 in 10 Jaipur projects registered with RERA in 2024 were already marked \"Completed\" by November 2026, 23 to 34 months after they registered. That is about the same share as for projects registered in 2017. The register's \"Completed\" status records what has been filed; it is not a record that homes were handed over.",
+    "use": "you write a due-diligence note on a project and the register shows it as \"Completed\".",
+    "limit": "RERA counts projects, not homes. The register's \"Completed\" status records what has been filed; it is not a record that homes were handed over. Statuses change from day to day.",
+    "figures": [
+     "c_ten",
+     "q_rera_months_hi",
+     "q_rera_months_lo",
+     "r_comp2024_in10",
+     "r_comp2024_r"
+    ]
+   },
+   {
+    "id": "C8",
+    "order": 16,
+    "tier": "Core",
+    "chapter": "Circle rates",
+    "title": "Which office you are in decides most of a circle rate",
+    "slug": "office-decides-circle-rate",
+    "path": "insights/office-decides-circle-rate/",
+    "value": "70.6",
+    "unit": "%",
+    "label": "Of the gap between two colonies' residential circle rates is explained by which registration office they fall under (the sub-registrar office: the government registration office for the area)",
+    "headline": "Most of the difference between two colonies' circle rates comes from which office they fall under: about 7 parts in 10, for residential and commercial rates alike. The kind of colony and the road matter, but less.",
+    "use": "you place a site's stamp-duty base, or compare the duty floor of two similar colonies in different parts of the city.",
+    "limit": "It describes the government's circle-rate table, not prices. A circle rate is the minimum value for stamp duty. No rupee rate is shown on this site.",
+    "figures": [
+     "c_ten",
+     "st_dlc_var_res",
+     "st_dlc_var_res_in10"
+    ]
+   },
+   {
+    "id": "C9",
+    "order": 17,
+    "tier": "Core",
+    "chapter": "Timing",
+    "title": "A scheme still auctioning in its second year is usually a cheaper scheme",
+    "slug": "second-year-schemes",
+    "path": "insights/second-year-schemes/",
+    "value": "23",
+    "unit": "%",
+    "label": "Higher rates in schemes in their first year of auctions than in schemes still auctioning in their second year, same zone and year",
+    "headline": "At JDA's auctions, schemes in their first year sold about 23% higher than schemes still selling in their second year, in the same zone and year. Inside one scheme there is no such gap. So a scheme that is still selling after a year is usually a cheaper scheme, not a cheaper moment.",
+    "use": "you value land near a JDA scheme that is still selling plots a year after it opened.",
+    "limit": "At JDA's auctions only. It is a pattern across schemes: the schemes still selling are the cheaper ones. It does not mean a plot loses value as its scheme ages. It is never a statement about a named scheme.",
+    "figures": [
+     "st_lc_contrast_r"
+    ]
+   },
+   {
+    "id": "C10",
+    "order": 18,
+    "tier": "Core",
+    "chapter": "What gets registered",
+    "title": "Registrations show no Jaipur boom or bust, April 2024 to October 2026",
+    "slug": "no-boom-or-bust",
+    "path": "insights/no-boom-or-bust/",
+    "value": "+2.0",
+    "unit": "%",
+    "label": "A year: the change in Jaipur district's sale deeds, once the usual busy and quiet months are allowed for",
+    "headline": "From April 2024 to October 2026, Jaipur's registered sale deeds moved about +2.0% a year once the seasons are allowed for, and the rest of Rajasthan about +1.7%. Both are small enough to be no change at all. There was no rush and no freeze.",
+    "use": "someone uses the number of registered sale deeds as a sign that Jaipur is booming or slumping.",
+    "limit": "A short window, April 2024 to October 2026. The state changed how it classes deeds twice before this window, so earlier months are not comparable. A sale deed is any transfer of property, not only new homes.",
+    "figures": [
+     "st_reg_jai_trend",
+     "st_reg_rest_trend"
+    ]
+   },
+   {
+    "id": "C11",
+    "order": 19,
+    "tier": "Core",
+    "chapter": "Which plot",
+    "title": "A corner shows up in the top bids, not the floor",
+    "slug": "corners-top-bids",
+    "path": "insights/corners-top-bids/",
+    "value": "+14.2",
+    "unit": "%",
+    "label": "Extra for a corner plot among the highest bids at JDA's auctions, each plot compared with its own scheme (a corner premium, not the band round a comparable)",
+    "headline": "At JDA's auctions, a corner's premium shows up in the highest bids, not the lowest. Among the highest bids a corner plot fetched +14.2% more. Among the lowest bids it fetched nothing clear: −2.2%.",
+    "use": "you price a corner plot, or a bidder asks how much extra a corner is worth at a JDA auction.",
+    "limit": "At JDA's auctions only. The two ends were each checked, but the gap between them was not tested on its own.",
+    "figures": [
+     "st_qr10_corner",
+     "st_qr90_corner"
+    ]
+   },
+   {
+    "id": "C12",
+    "order": 20,
+    "tier": "Core",
+    "chapter": "How sure is a comparable",
+    "title": "A re-auctioned plot resells in line with its scheme",
+    "slug": "re-auctioned-plots",
+    "path": "insights/re-auctioned-plots/",
+    "value": "+0.7",
+    "unit": "%",
+    "label": "The typical gap between a returned plot's change in price and its scheme's change over the same dates",
+    "headline": "At JDA's auctions, a plot that came back to auction resold in line with its scheme. Its price moved about as much as the scheme's prices did over the same dates: the typical gap was +0.7%, next to nothing. There is no sign that a returned plot sells cheap.",
+    "use": "you value a JDA plot that has come back to auction, or a bidder hopes a returned plot will be a bargain.",
+    "limit": "At JDA's auctions only, on 109 plots. The results page does not say why a plot came back, so never read a return as a default or an overbid.",
+    "figures": [
+     "st_rs_rel"
+    ]
+   },
+   {
+    "id": "C13",
+    "order": 21,
+    "tier": "Core",
+    "chapter": "Timing",
+    "title": "There is no reliable month to bid at JDA",
+    "slug": "no-month-to-bid",
+    "path": "insights/no-month-to-bid/",
+    "value": "No reliable month",
+    "unit": "",
+    "label": "Counted one way, February-March sold +4.2% against the other months (it could be as low as +1.4% or as high as +7.2%), once the steady climb in prices through each year is allowed for",
+    "headline": "No month at JDA's auctions reliably sells higher. Count one way and February-March looks about 4% dearer; count another and about 2% cheaper. A gap that flips with the counting is not one to plan around.",
+    "use": "a client asks whether to wait for a particular month to bid at a JDA auction.",
+    "limit": "At JDA's auctions only. This is a \"no\" finding: the sign flips with the way of counting, and that is the point. The number of auctions per month shows no reliable season either.",
+    "figures": [
+     "st_febmar_det_r",
+     "st_febmar_naive_r"
+    ]
+   },
+   {
+    "id": "C14",
+    "order": 22,
+    "tier": "Core",
+    "chapter": "Circle rates",
+    "title": "The walled city's circle rates were back at their 2014 level by December 2024",
+    "slug": "walled-city-2014",
+    "path": "insights/walled-city-2014/",
+    "value": "About where it was in 2014",
+    "unit": "",
+    "label": "The walled-city office's (JAIPUR-VI) typical residential circle rate on 1 December 2024 against October 2014: a change of −0.8%",
+    "headline": "On 1 December 2024, the walled-city office's typical circle rate was where it stood in October 2014: −0.8% for residential rates and −1.6% for commercial. Over the same years, residential rates in JAIPUR-I rose +38.7% and in JAIPUR-II +36.6%.",
+    "use": "you read an old-city circle rate as a guide to how values there have changed, or compare duty floors across the central offices.",
+    "limit": "Only 3 offices have rate histories back to 2014 for enough colonies. The changes are before inflation; figures after inflation are held back for now. It describes the government's rate table, not prices. No rupee rate is shown.",
+    "figures": [
+     "d14_i_res",
+     "d14_ii_res",
+     "d14_vi_com",
+     "d14_vi_res"
+    ]
+   }
+  ]
+ }
+}
