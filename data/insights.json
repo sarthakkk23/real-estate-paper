@@ -23,7 +23,7 @@
     "unit": "%",
     "label": "Rise in plot prices at JDA's auctions, 2019 to 2025",
     "headline": "From 2019 to 2025, plots at JDA's auctions rose about 126%. Over the same years, the value banks put on Jaipur homes rose about 38%. These are two numbers about two different things. Read them side by side.",
-    "use": "you bring an old land value up to today, or a plot owner reads a home-price index as if it were his plot's price.",
+    "use": "you bring an old land value up to today, or a plot owner reads a home-price index as if it were their plot's price.",
     "limit": "One seller's new plots, not Jaipur's whole land market; only 6 schemes sold in both years. The homes figure includes buildings, moves slowly by design, and rests on one reading.",
     "figures": [
      "l1_land_r",
@@ -282,7 +282,7 @@
     "unit": "%",
     "label": "Typical rise in residential circle rates in the SANGANER-I office in the July 2026 revision, on the city's edge",
     "headline": "The July 2026 revision raised circle rates by very different amounts in different offices. In the walled-city office, residential rates rose about 19% and commercial rates barely moved (+1.2%). On the city's edge, residential rates rose +47.7% in SANGANER-I, +47.2% in SANGANER-II and +45.5% in BASSI.",
-    "use": "you redo a stamp-duty cost line written before August 2026, or a buyer asks how much his duty base moved.",
+    "use": "you redo a stamp-duty cost line written before August 2026, or a buyer asks how much their duty base moved.",
     "limit": "These are sampled colonies in 7 offices, not weighted by how many sales each sees. 9 of 27 offices could not be dated. A circle rate is the government's minimum value for stamp duty, not a price. No rupee rate is shown on this site.",
     "figures": [
      "s1_bassi_res",
